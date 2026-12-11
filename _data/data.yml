@@ -148,6 +148,22 @@ projects:
        ITMO University schedule bot for Discord
 
 talks:
+  - time: Dec 2026
+    organization: "Radboud University: 27th Informal Workshop on Term Rewriting"
+    authors: Mikhail Ushakov
+    title: Interval Interpretations for Automatic Termination Analysis of LCTRSs
+    link: https://www.youtube.com/watch?v=3ea8Rtel7Ms
+    details: |
+      Integer operations such as subtraction are not monotone, 
+      which makes classical interpretation methods hard to apply to Logically Constrained Term Rewriting Systems (LCTRSs). 
+      In this talk, we introduce interval interpretations, a new interpretation method for LCTRSs, 
+      motivating this approach by comparing it with polynomial interpretations and cost-size tuple interpretations. 
+      We present this idea in the context of the dependency pair framework. We also present Ranger, 
+      an automatic termination tool based on this technique, and discuss its implementation details, 
+      such as the automatic generation of interpretations and the optimization of termination problems using several techniques, 
+      including integer elimination, min/max elimination, Farkas' lemma, and the absolute positiveness criterion. 
+      Finally, we demonstrate the current capabilities of the tool on various examples, including real problems from the TPDB.
+      <a href="https://www.mikhirurg.nl/talks/TeReSe2026.pdf"> Slides </a>
   - time: Jun 2026
     organization: "Radboud University: Research Internship"
     authors: Mikhail Ushakov
